@@ -1,4 +1,3 @@
-# Setup the project
 To set up the project at your local machine you have to do the following steps.
 
 ## Add Firebase
